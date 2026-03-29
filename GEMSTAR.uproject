@@ -57,6 +57,10 @@
 		{
 			"Name": "ue_visualizer_feature",
 			"Enabled": true
+		},
+		{
+			"Name": "ue_ros2_feature",
+			"Enabled": true
 		}
 	]
 }

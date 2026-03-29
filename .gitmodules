@@ -22,3 +22,6 @@
 [submodule "Plugins/GameFeatures/ue_vehicle_feature"]
 	path = Plugins/GameFeatures/ue_vehicle_feature
 	url = https://github.com/DLR-TS/ue_vehicle_feature.git
+[submodule "Plugins/GameFeatures/ue_ros2_feature"]
+	path = Plugins/GameFeatures/ue_ros2_feature
+	url = git@github.com:Ximena-Quevedo-Martinez/ue_ros2_feature.git
